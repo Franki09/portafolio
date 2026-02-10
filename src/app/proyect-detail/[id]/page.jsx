@@ -134,13 +134,15 @@ function ProyectDetail({ params }) {
           {/* Enlaces - Fuera del contenedor pero con el mismo ancho */}
           {/* flex-col en móvil, sm:flex-row en tablet */}
           <div className="flex flex-col sm:flex-row gap-4 font-unbounded">
-            <Link
-              href={proyecto.repoUrl}
-              target="_blank"
-              className="flex-1 text-center px-4 py-3 sm:px-6 bg-secondary-dark text-white rounded-lg hover:bg-secondary-dark/70 hover:scale-105 transition-colors text-sm sm:text-lg font-semibold"
-            >
-              {data.buttons.proyects.detail.repo}
-            </Link>
+            {proyecto.repoUrl && (
+              <Link
+                href={proyecto.repoUrl}
+                target="_blank"
+                className="flex-1 text-center px-4 py-3 sm:px-6 bg-secondary-dark text-white rounded-lg hover:bg-secondary-dark/70 hover:scale-105 transition-colors text-sm sm:text-lg font-semibold"
+              >
+                {data.buttons.proyects.detail.repo}
+              </Link>
+            )}
             <Link
               href={proyecto.deployUrl}
               target="_blank"

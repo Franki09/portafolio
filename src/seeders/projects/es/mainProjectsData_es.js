@@ -29,7 +29,7 @@ export const mainProjectsEs = [
     deployUrl: "https://proyecto-m4-eight.vercel.app/",
     note: {
       exist: true,
-      text: "Es posible que las solicitudes tarden un poco en procesarse al inicio, debido a la versión actual del backend en uso. Disculpa las molestias.",
+      text: "No se puede experimentar al completo el proyecto ya que el deploy del back no funciona por limitaciones del plan gratuito de Render, disculpa las molestias",
     },
   },
   {
@@ -71,7 +71,53 @@ export const mainProjectsEs = [
     deployUrl: "https://solvex-front.vercel.app/",
     note: {
       exist: true,
-      text: "No se puede experimentar al completo el proyecto ya que el deploy del back no funciona y no tengo acceso a el, disculpa las molestias",
+      text: "No se puede experimentar al completo el proyecto ya que el deploy del back no funciona por limitaciones del plan gratuito de Render, disculpa las molestias",
+    },
+  },
+  {
+    id: "3",
+    name: "VM Leaders Academy",
+    type: "Plataforma de desarrollo personal",
+    devType: "Front-End",
+    image: [
+      "/proyectos/VM Company/VM-Company1.png",
+      "/proyectos/VM Company/VM-Company2.png",
+      "/proyectos/VM Company/VM-Company3.png",
+      "/proyectos/VM Company/VM-Company4.png",
+      "/proyectos/VM Company/VM-Company5.png",
+    ],
+    desc: "Participación en la reestructuración y ampliación de la página de VM Leaders Academy, enfocada en mejorar la experiencia de usuario y facilitar la gestión de contenidos mediante CMS. El proyecto incluyó la creación de nuevos diseños, páginas y optimizaciones para dispositivos móviles",
+    devFunctions: [
+      "Creación de nuevos diseños y páginas orientados a la usabilidad y experiencia del usuario",
+      "Mejoras de UX/UI en distintas secciones del sitio",
+      "Implementación de colecciones CMS para contenido dinámico y fácil de administrar",
+      "Optimización del sitio para usuarios móviles y ajustes básicos de SEO",
+    ],
+    techUsed: ["Wix Studio", "Wix CMS"],
+    colaborators: {
+      existed: true,
+      socials: [
+        {
+          name: "Laura Ocampo",
+          linkedin: "https://www.linkedin.com/in/locampocam/",
+        },
+        {
+          name: "José Antonio Rojas Huaman",
+          linkedin: "https://www.linkedin.com/in/joserojas2508/",
+        },
+      ],
+    },
+    for: {
+      name: "VM Company",
+      image: "/logos/VM-logo.jpg",
+      web: "https://www.linkedin.com/company/vm-leaders-academy/",
+      when: "Noviembre 2025 - Febrero 2026",
+    },
+    repoUrl: "",
+    deployUrl: "https://locampoc.wixstudio.com/vivi",
+    note: {
+      exist: true,
+      text: "El proyecto se desarrolló utilizando Wix Studio, lo que limita el acceso al código fuente y a la gestión de repositorios. Sin embargo, el sitio está completamente funcional y se puede visitar a través del enlace de despliegue proporcionado. Este deploy es una copia de la entrega de Enero 2026, por lo que es posible que se hayan realizado actualizaciones o cambios posteriores a esa fecha, en la pagina oficial.",
     },
   },
 ];
