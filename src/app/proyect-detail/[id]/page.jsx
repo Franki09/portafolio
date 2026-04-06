@@ -85,7 +85,7 @@ function ProyectDetail({ params }) {
               </div>
 
               {/* Colaboradores (si existen) - Espacio aumentado con pt-4 y pb-6 */}
-              {proyecto.colaborators?.existed === true && (
+              {proyecto.colaborators?.socials?.length > 0 && (
                 <div className="border-b-2 border-accent pt-4 pb-6">
                   <h3 className="text-xl sm:text-2xl font-bold font-grotesk mb-3 text-secondary-dark">
                     {data.projectDetail.colaborators}
@@ -149,15 +149,15 @@ function ProyectDetail({ params }) {
               className="flex-1 text-center px-4 py-3 sm:px-6 bg-primary-base text-white rounded-lg hover:bg-primary-base/70 hover:scale-105 transition-colors text-sm sm:text-lg font-semibold"
             >
               {data.buttons.proyects.detail.deploy}
-              {proyecto.note.exist === true && <span className="text-red-500">*</span>}
+              {proyecto.note && <span className="text-red-500">*</span>}
             </Link>
           </div>
 
           {/* Nota (si existe) - Fuera del contenedor pero con el mismo ancho */}
-          {proyecto.note?.exist === true && (
+          {proyecto.note && (
             <div className="bg-red-50 border-2 border-red-300 p-4 rounded-lg">
               {/* Este texto mantiene su color de nota */}
-              <p className="text-red-600 text-sm sm:text-base font-mono">*{proyecto.note.text}</p>
+              <p className="text-red-600 text-sm sm:text-base font-mono">*{proyecto.note}</p>
             </div>
           )}
         </div>

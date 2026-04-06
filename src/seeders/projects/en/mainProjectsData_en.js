@@ -15,10 +15,7 @@ export const mainProjectsEn = [
       "Deployment of the application on Vercel and configuration of the database connection",
     ],
     techUsed: ["Next.js", "Tailwind CSS", "TypeScript", "Vercel", "Express.js", "PostgreSQL"],
-    colaborators: {
-      existed: false,
-      socials: [],
-    },
+    colaborators: {},
     for: {
       name: "Henry Bootcamp",
       image: "/logos/logoHenry.jpg",
@@ -27,10 +24,7 @@ export const mainProjectsEn = [
     },
     repoUrl: "https://github.com/Franki09/PM4FE-Franki09",
     deployUrl: "https://proyecto-m4-eight.vercel.app/",
-    note: {
-      exist: true,
-      text: "The project cannot be fully experienced because the backend deployment is not working due to limitations of Render’s free plan. Sorry for the inconvenience.",
-    },
+    note: "The project cannot be fully experienced because the backend deployment is not working due to limitations of Render’s free plan. Sorry for the inconvenience.",
   },
   {
     id: "2",
@@ -49,7 +43,6 @@ export const mainProjectsEn = [
     ],
     techUsed: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
     colaborators: {
-      existed: true,
       socials: [
         {
           name: "Mariana Lopez",
@@ -69,10 +62,7 @@ export const mainProjectsEn = [
     },
     repoUrl: "https://github.com/solvex-company/solvex-front",
     deployUrl: "https://solvex-front.vercel.app/",
-    note: {
-      exist: true,
-      text: "The project cannot be fully experienced because the backend deployment is not working due to limitations of Render’s free plan. Sorry for the inconvenience.",
-    },
+    note: "The project cannot be fully experienced because the backend deployment is not working due to limitations of Render’s free plan. Sorry for the inconvenience.",
   },
   {
     id: "3",
@@ -95,7 +85,6 @@ export const mainProjectsEn = [
     ],
     techUsed: ["Wix Studio", "Wix CMS"],
     colaborators: {
-      existed: true,
       socials: [
         {
           name: "Laura Ocampo",
@@ -115,9 +104,40 @@ export const mainProjectsEn = [
     },
     repoUrl: "",
     deployUrl: "https://locampoc.wixstudio.com/vivi",
-    note: {
-      exist: true,
-      text: "The project was developed using Wix Studio, which limits access to the source code and repository management. However, the site is fully functional and can be visited through the provided deployment link. This deploy is a copy of the January 2026 delivery, so updates or changes may have been made after that date on the official website.",
+    note: "The project was developed using Wix Studio, which limits access to the source code and repository management. However, the site is fully functional and can be visited through the provided deployment link. This deploy is a copy of the January 2026 delivery, so updates or changes may have been made after that date on the official website.",
+  },
+  {
+    id: "4",
+    name: "Bayres Juegos",
+    type: "Corporate website and inflatable products catalog",
+    devType: "Full-Stack",
+    image: [
+      "/proyectos/Bayres/Bayres-Juegos (1).png",
+      "/proyectos/Bayres/Bayres-Juegos (2).png",
+      "/proyectos/Bayres/Bayres-Juegos (3).png",
+      "/proyectos/Bayres/Bayres-Juegos (4).png",
+      "/proyectos/Bayres/Bayres-Juegos (5).png",
+    ],
+    desc: "Development of a corporate website with a dynamic product catalog for Bayres Juegos, focused on showcasing and managing inflatable products. The project included the implementation of a headless CMS using Strapi, integration with a Next.js frontend, and production deployment using Vercel and Render. Additional work involved domain configuration, image optimization, and cloud storage setup.",
+    devFunctions: [
+      "Frontend development with Next.js focused on performance and user experience",
+      "Backend implementation using Strapi as a CMS for dynamic product management",
+      "Integration between frontend and backend through REST API",
+      "Deployment and configuration of the frontend on Vercel and backend on Render",
+      "Image storage integration using Cloudinary",
+      "Custom domain setup, DNS configuration, and integration with external services",
+      "Basic SEO optimization and content structuring",
+    ],
+    techUsed: ["Next.js", "React", "Strapi", "Cloudinary", "Vercel", "Render"],
+    colaborators: {},
+    for: {
+      name: "Bayres Juegos",
+      image: "/proyectos/Bayres/logo.png",
+      web: "https://www.instagram.com/bayresjuegosok/",
+      when: "March 2026",
     },
+    repoUrl: "https://github.com/Franki09/Bayres-Juegos",
+    deployUrl: "https://bayresjuegos.com",
+    note: "",
   },
 ];
