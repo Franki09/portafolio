@@ -54,4 +54,15 @@ export const sideProjectsEs = [
       apk: "https://github.com/Franki09/TravelSpot/releases/latest",
     },
   },
+  {
+    id: "6",
+    name: "Responsive Component",
+    image: "/proyectos/sideProyects/ProductComponent.png",
+    desc: "Challenge de Frontend mentor en donde debia hacer un componente de producto con propiedades responsivas, segun el tamaño de la pantalla.",
+    techUsed: ["Next", "Tailwind CSS", "Vercel"],
+    repoUrl: "https://github.com/Franki09/FrontEndMentor-ProductComponent",
+    deployUrl: {
+      vercel: "https://front-end-mentor-product-component.vercel.app/",
+    },
+  },
 ];
